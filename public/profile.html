@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Profile</title>
+</head>
+<body>
+
+<h2>User Profile</h2>
+
+<button onclick="loadProfile()">Load Profile</button>
+
+<script>
+async function loadProfile(){
+
+const res = await fetch("/profile");
+const data = await res.json();
+
+alert("Name: "+data.name+" Email: "+data.email);
+}
+</script>
+
+</body>
+</html>
